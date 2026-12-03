@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03 20:05",
+  "updatedAt": "2026-12-04 05:27",
   "navDate": "2026-12-03",
   "source": "github-actions · fund.eastmoney.com/pingzhongdata",
   "failed": [],
@@ -61,24 +61,24 @@
       "name": "泰康悦享180天持有期债券C"
     },
     "020807": {
-      "annual": 3.0321,
-      "nav": 1.0723,
-      "navDate": "2026-12-02",
-      "days": 853,
+      "annual": 3.0449,
+      "nav": 1.0727,
+      "navDate": "2026-12-03",
+      "days": 854,
       "name": "泰康悦享60天持有期债券A"
     },
     "020810": {
-      "annual": 2.8633,
-      "nav": 1.0682,
-      "navDate": "2026-12-02",
-      "days": 853,
+      "annual": 2.8805,
+      "nav": 1.0687,
+      "navDate": "2026-12-03",
+      "days": 854,
       "name": "泰康悦享60天持有期债券E"
     },
     "020808": {
-      "annual": 2.7685,
-      "nav": 1.0659,
-      "navDate": "2026-12-02",
-      "days": 853,
+      "annual": 2.7817,
+      "nav": 1.0663,
+      "navDate": "2026-12-03",
+      "days": 854,
       "name": "泰康悦享60天持有期债券C"
     }
   },
